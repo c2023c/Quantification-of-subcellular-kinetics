@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.nd2
+*.ND2
+*_results*.csv
+*_results*.json
+.DS_Store
